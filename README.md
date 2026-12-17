@@ -3,6 +3,7 @@
 Un taller de personajes 2D, con ilustraciones vectoriales originales generadas por código. No necesita Internet ni instalar dependencias.
 
 ## Jugar
+0. [Ir al juego](http://renatamassri.github.io/mundo)
 1. Elegir el tipo de personaje, personalizar cara y cuerpo, vestirlo y elegir un fondo.
 2. Guardar en el álbum o descargar la imagen en PNG.
 
