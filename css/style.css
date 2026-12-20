@@ -11,8 +11,8 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;-webkit-tap-highli
 .options.costume-options .thumb{height:116px}.options.costume-options .option{min-height:139px}@media(max-width:800px){.options.costume-options .thumb{height:91px}.options.costume-options .option{min-height:113px}}
 
 /* Dos acciones de foto, sin álbum ni términos técnicos. */
-.share-main{border:1px solid #276b55;border-radius:13px;background:#397e65;color:#fff;font-weight:800;padding:11px 14px;box-shadow:0 3px 0 #276b55;white-space:nowrap;font-size:14px}
-.share-main:hover:not(:disabled){background:#469174}
+.share-main{border:1px solid var(--line);border-radius:13px;background:white;color:inherit;font-weight:750;padding:11px 16px;box-shadow:0 2px 0 #eee4e6;white-space:nowrap;font-size:13px}
+.share-main:hover:not(:disabled){background:#fff4f7}
 .preview-actions .share-main,.preview-actions .secondary{min-height:44px}
 .photo-overlay[hidden],.photo-sheet [hidden]{display:none!important}
 .photo-overlay{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:14px;background:#392e4280;backdrop-filter:blur(3px)}
