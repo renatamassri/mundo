@@ -10,7 +10,7 @@
   <section class="preview-panel" aria-label="Personaje">
     <div class="stage-heading"><div class="name-wrap"><label for="name">Nombre</label><input id="name" maxlength="35" value="Mi personaje" placeholder="Mi personaje" autocomplete="off"></div><button class="icon-btn" id="reset" title="Empezar de nuevo" aria-label="Empezar de nuevo">↻</button></div>
     <div class="stage" id="stage"></div>
-    <div class="preview-actions"><button id="save" class="secondary">♡ Guardar en álbum</button><button id="export" class="secondary">↓ Descargar PNG</button></div>
+    <div class="preview-actions"><button id="share" class="share-main" type="button">↗ Compartir</button><button id="export" class="secondary" type="button">↓ Descargar foto</button></div>
   </section>
   <section class="editor-panel" aria-label="Editor">
     <nav class="tabs" aria-label="Menú del editor" id="tabs"></nav>
@@ -22,7 +22,19 @@
     </div>
   </section>
 </main>
+<div id="photo-overlay" class="photo-overlay" hidden>
+  <section class="photo-sheet" role="dialog" aria-modal="true" aria-labelledby="photo-title">
+    <div class="photo-head"><h2 id="photo-title">Tu foto</h2><button type="button" class="icon-btn" id="photo-close" aria-label="Cerrar">×</button></div>
+    <img id="photo-preview" alt="Foto de tu personaje" hidden>
+    <p id="photo-status" role="status" aria-live="polite">Preparando tu foto…</p>
+    <div class="photo-actions">
+      <button id="photo-share" class="share-main" type="button" hidden>↗ Compartir foto</button>
+      <a id="photo-download" class="secondary photo-download" hidden>↓ Descargar foto</a>
+      <button id="photo-copy" class="secondary" type="button" hidden>Copiar foto</button>
+    </div>
+  </section>
+</div>
 <div id="toast" role="status" aria-live="polite"></div>
 <footer>Hecho para imaginar, combinar y jugar. <span>♥</span></footer>
-<script src="js/catalog.js"></script><script src="js/draw.js"></script><script src="js/game.js"></script>
+<script src="js/catalog.js"></script><script src="js/draw.js"></script><script src="js/photo.js"></script><script src="js/game.js"></script>
 </body></html>
